@@ -34,6 +34,7 @@ $PRYSMSRC/bazel-bin/cmd/beacon-chain/beacon-chain_/beacon-chain ${CPFLAGS} \
 --jwt-secret=${ETHENVS}/jwt.hex \
 --accept-terms-of-use \
 --pprof \
+--partial-data-columns \
 --bootstrap-node="`cat $PANDA/bootstrap_nodes.txt | tr -s '\n' ','`" \
 --log-file=${PRYSMRUN}/beacon.log
 
